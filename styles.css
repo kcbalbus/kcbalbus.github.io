@@ -259,6 +259,17 @@ a:focus-visible,
   color: var(--text);
 }
 
+.role-type {
+  font-weight: 400;
+  color: var(--muted);
+}
+
+/* Description under a single role — takes the full row below name and date */
+.roles .role-details {
+  flex-basis: 100%;
+  margin: 4px 0 10px;
+}
+
 /* Education — plain rows, no timeline */
 .edu-list {
   list-style: none;
